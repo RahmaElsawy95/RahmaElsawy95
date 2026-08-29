@@ -2,12 +2,9 @@
 
 <img src="./Hello_.gif" alt="HELLO" width="60%"/>
 
-<br><br>
+<h1>Hi, I'm Rahma Elsawy 👋</h1>
 
-</div>
-# 👋 Hi, I'm Rahma Elsawy
-
-### 🐍 Python Learner | 🌱 Beginner Developer | 🤖 AI Enthusiast
+<h3>🐍 Python Learner | 🌱 Beginner Developer | 🤖 AI Enthusiast</h3>
 
 </div>
 
